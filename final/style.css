@@ -1,0 +1,203 @@
+body {
+  background-image: url("images/Room\ illustration.svg");
+  background-color: #c1e3e6; 
+  background-size: cover;     
+  background-repeat: no-repeat; 
+  background-position: center;
+  min-height: 80vh;            
+  margin: 0;
+}
+
+/* leaf */
+.svg-link-container {
+  position: absolute;
+  top: 40px;
+  left: 695px;
+  z-index: 11;
+  display: inline-block;
+  width: 120px;
+}
+
+.svg-link-container .svg-base {
+  display: block;
+  width: 40%;
+  height: auto;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.svg-link-container .svg-hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: auto;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.svg-link-container:hover .svg-base,
+.svg-link-container:focus-visible .svg-base {
+  opacity: 0;
+}
+
+.svg-link-container:hover .svg-hover,
+.svg-link-container:focus-visible .svg-hover {
+  opacity: 1;
+}
+
+
+
+
+/* magazine */
+
+.svg-link-container1 {
+  position: absolute;
+  bottom: 70px;
+  right: 350px;
+  z-index: 10;
+  display: inline-block;
+  width: 120px;
+}
+
+.svg-link-container1 .svg-base1 {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.svg-link-container1 .svg-hover1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: auto;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.svg-link-container1:hover .svg-base1,
+.svg-link-container1:focus-visible .svg-base1 {
+  opacity: 0;
+}
+
+.svg-link-container1:hover .svg-hover1,
+.svg-link-container1:focus-visible .svg-hover1 {
+  opacity: 1;
+}
+
+
+/* pictureframe */
+
+.svg-link-container2 {
+  position: absolute;
+  top: 40px;
+  right: 100px;
+  z-index: 10;
+  display: inline-block;
+  width: 120px;
+}
+
+.svg-link-container2 .svg-base2 {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.svg-link-container2 .svg-hover2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 110%;
+  height: auto;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.svg-link-container2:hover .svg-base2,
+.svg-link-container2:focus-visible .svg-base2 {
+  opacity: 0;
+}
+
+.svg-link-container2:hover .svg-hover2,
+.svg-link-container2:focus-visible .svg-hover2 {
+  opacity: 1;
+}
+
+
+/* poem */
+
+.svg-link-container3 {
+  position: absolute;
+  bottom: 230px;
+  left: 700px;
+  z-index: 10;
+  display: inline-block;
+  width: 120px;
+}
+
+.svg-link-container3 .svg-base3 {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.svg-link-container3 .svg-hover3 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: auto;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.svg-link-container3:hover .svg-base3,
+.svg-link-container3:focus-visible .svg-base3 {
+  opacity: 0;
+}
+
+.svg-link-container3:hover .svg-hover3,
+.svg-link-container3:focus-visible .svg-hover3 {
+  opacity: 1;
+}
+
+/* window */
+
+.svg-link-container4 {
+  position: absolute;
+  top: -100px;
+  left: 440px;
+  z-index: 10;
+  display: inline-block;
+  width: 120px;
+}
+
+.svg-link-container4 .svg-base4 {
+  display: block;
+  width: 300%;
+  height: auto;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.svg-link-container4 .svg-hover4 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 300%;
+  height: auto;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.svg-link-container4:hover .svg-base4,
+.svg-link-container4:focus-visible .svg-base4 {
+  opacity: 0;
+}
+
+.svg-link-container4:hover .svg-hover4,
+.svg-link-container4:focus-visible .svg-hover4 {
+  opacity: 1;
+}
